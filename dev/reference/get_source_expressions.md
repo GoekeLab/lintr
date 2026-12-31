@@ -119,7 +119,7 @@ get_source_expressions(tmp)
 #> $expressions
 #> $expressions[[1]]
 #> $expressions[[1]]$filename
-#> [1] "/tmp/RtmpvuJ3xC/file196368b3028b"
+#> [1] "/tmp/RtmpAWGdeX/file1897339952df"
 #> 
 #> $expressions[[1]]$line
 #> [1] 1
@@ -153,26 +153,33 @@ get_source_expressions(tmp)
 #>             res <- combine_nodesets(function_call_cache, s4_slot_cache)
 #>         }
 #>         else {
+#>             if (!has_calls) {
+#>                 return(empty_nodeset)
+#>             }
 #>             res <- function_call_cache
 #>         }
 #>     }
+#>     else if (include_s4_slots) {
+#>         res <- combine_nodesets(function_call_cache[call_names %in% 
+#>             function_names], s4_slot_cache[names(s4_slot_cache) %in% 
+#>             function_names])
+#>     }
 #>     else {
-#>         include_function_idx <- names(function_call_cache) %in% 
-#>             function_names
-#>         if (include_s4_slots) {
-#>             res <- combine_nodesets(function_call_cache[include_function_idx], 
-#>                 s4_slot_cache[names(s4_slot_cache) %in% function_names])
+#>         if (!has_calls) {
+#>             return(empty_nodeset)
 #>         }
-#>         else {
-#>             res <- function_call_cache[include_function_idx]
+#>         include_function_idx <- call_names %in% function_names
+#>         if (!any(include_function_idx)) {
+#>             return(if (keep_names) empty_named_nodeset else empty_nodeset)
 #>         }
+#>         res <- function_call_cache[include_function_idx]
 #>     }
 #>     if (keep_names) 
 #>         res
 #>     else unname(res)
 #> }
-#> <bytecode: 0x561d4c86abc0>
-#> <environment: 0x561d4c45b6c0>
+#> <bytecode: 0x55894a8cb480>
+#> <environment: 0x558948d66508>
 #> 
 #> $expressions[[1]]$content
 #> [1] "x <- 1"
@@ -180,7 +187,7 @@ get_source_expressions(tmp)
 #> 
 #> $expressions[[2]]
 #> $expressions[[2]]$filename
-#> [1] "/tmp/RtmpvuJ3xC/file196368b3028b"
+#> [1] "/tmp/RtmpAWGdeX/file1897339952df"
 #> 
 #> $expressions[[2]]$line
 #> [1] 2
@@ -218,26 +225,33 @@ get_source_expressions(tmp)
 #>             res <- combine_nodesets(function_call_cache, s4_slot_cache)
 #>         }
 #>         else {
+#>             if (!has_calls) {
+#>                 return(empty_nodeset)
+#>             }
 #>             res <- function_call_cache
 #>         }
 #>     }
+#>     else if (include_s4_slots) {
+#>         res <- combine_nodesets(function_call_cache[call_names %in% 
+#>             function_names], s4_slot_cache[names(s4_slot_cache) %in% 
+#>             function_names])
+#>     }
 #>     else {
-#>         include_function_idx <- names(function_call_cache) %in% 
-#>             function_names
-#>         if (include_s4_slots) {
-#>             res <- combine_nodesets(function_call_cache[include_function_idx], 
-#>                 s4_slot_cache[names(s4_slot_cache) %in% function_names])
+#>         if (!has_calls) {
+#>             return(empty_nodeset)
 #>         }
-#>         else {
-#>             res <- function_call_cache[include_function_idx]
+#>         include_function_idx <- call_names %in% function_names
+#>         if (!any(include_function_idx)) {
+#>             return(if (keep_names) empty_named_nodeset else empty_nodeset)
 #>         }
+#>         res <- function_call_cache[include_function_idx]
 #>     }
 #>     if (keep_names) 
 #>         res
 #>     else unname(res)
 #> }
-#> <bytecode: 0x561d4c86abc0>
-#> <environment: 0x561d4cb9a3a0>
+#> <bytecode: 0x55894a8cb480>
+#> <environment: 0x558948d67e08>
 #> 
 #> $expressions[[2]]$content
 #> [1] "y <- x + 1"
@@ -245,7 +259,7 @@ get_source_expressions(tmp)
 #> 
 #> $expressions[[3]]
 #> $expressions[[3]]$filename
-#> [1] "/tmp/RtmpvuJ3xC/file196368b3028b"
+#> [1] "/tmp/RtmpAWGdeX/file1897339952df"
 #> 
 #> $expressions[[3]]$file_lines
 #>            1            2 
@@ -292,26 +306,33 @@ get_source_expressions(tmp)
 #>             res <- combine_nodesets(function_call_cache, s4_slot_cache)
 #>         }
 #>         else {
+#>             if (!has_calls) {
+#>                 return(empty_nodeset)
+#>             }
 #>             res <- function_call_cache
 #>         }
 #>     }
+#>     else if (include_s4_slots) {
+#>         res <- combine_nodesets(function_call_cache[call_names %in% 
+#>             function_names], s4_slot_cache[names(s4_slot_cache) %in% 
+#>             function_names])
+#>     }
 #>     else {
-#>         include_function_idx <- names(function_call_cache) %in% 
-#>             function_names
-#>         if (include_s4_slots) {
-#>             res <- combine_nodesets(function_call_cache[include_function_idx], 
-#>                 s4_slot_cache[names(s4_slot_cache) %in% function_names])
+#>         if (!has_calls) {
+#>             return(empty_nodeset)
 #>         }
-#>         else {
-#>             res <- function_call_cache[include_function_idx]
+#>         include_function_idx <- call_names %in% function_names
+#>         if (!any(include_function_idx)) {
+#>             return(if (keep_names) empty_named_nodeset else empty_nodeset)
 #>         }
+#>         res <- function_call_cache[include_function_idx]
 #>     }
 #>     if (keep_names) 
 #>         res
 #>     else unname(res)
 #> }
-#> <bytecode: 0x561d4c86abc0>
-#> <environment: 0x561d4a4553d0>
+#> <bytecode: 0x55894a8cb480>
+#> <environment: 0x5589494a5158>
 #> 
 #> $expressions[[3]]$terminal_newline
 #> [1] TRUE

@@ -19,6 +19,8 @@ The following linters are tagged with 'readability':
 
 - [`commas_linter`](https://lintr.r-lib.org/dev/reference/commas_linter.md)
 
+- [`comment_linter`](https://lintr.r-lib.org/dev/reference/comment_linter.md)
+
 - [`commented_code_linter`](https://lintr.r-lib.org/dev/reference/commented_code_linter.md)
 
 - [`comparison_negation_linter`](https://lintr.r-lib.org/dev/reference/comparison_negation_linter.md)
@@ -36,6 +38,8 @@ The following linters are tagged with 'readability':
 - [`expect_length_linter`](https://lintr.r-lib.org/dev/reference/expect_length_linter.md)
 
 - [`expect_named_linter`](https://lintr.r-lib.org/dev/reference/expect_named_linter.md)
+
+- [`expect_no_condition_linter`](https://lintr.r-lib.org/dev/reference/expect_no_condition_linter.md)
 
 - [`expect_not_linter`](https://lintr.r-lib.org/dev/reference/expect_not_linter.md)
 
@@ -56,6 +60,8 @@ The following linters are tagged with 'readability':
 - [`if_switch_linter`](https://lintr.r-lib.org/dev/reference/if_switch_linter.md)
 
 - [`implicit_assignment_linter`](https://lintr.r-lib.org/dev/reference/implicit_assignment_linter.md)
+
+- [`implicit_coercion_linter`](https://lintr.r-lib.org/dev/reference/implicit_coercion_linter.md)
 
 - [`indentation_linter`](https://lintr.r-lib.org/dev/reference/indentation_linter.md)
 
@@ -130,6 +136,8 @@ The following linters are tagged with 'readability':
 - [`system_file_linter`](https://lintr.r-lib.org/dev/reference/system_file_linter.md)
 
 - [`T_and_F_symbol_linter`](https://lintr.r-lib.org/dev/reference/T_and_F_symbol_linter.md)
+
+- [`testthat_skip_linter`](https://lintr.r-lib.org/dev/reference/testthat_skip_linter.md)
 
 - [`unnecessary_concatenation_linter`](https://lintr.r-lib.org/dev/reference/unnecessary_concatenation_linter.md)
 

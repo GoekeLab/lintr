@@ -17,6 +17,8 @@ The following linters are tagged with 'style':
 
 - [`commas_linter`](https://lintr.r-lib.org/dev/reference/commas_linter.md)
 
+- [`comment_linter`](https://lintr.r-lib.org/dev/reference/comment_linter.md)
+
 - [`commented_code_linter`](https://lintr.r-lib.org/dev/reference/commented_code_linter.md)
 
 - [`condition_call_linter`](https://lintr.r-lib.org/dev/reference/condition_call_linter.md)
@@ -30,6 +32,8 @@ The following linters are tagged with 'style':
 - [`function_left_parentheses_linter`](https://lintr.r-lib.org/dev/reference/function_left_parentheses_linter.md)
 
 - [`implicit_assignment_linter`](https://lintr.r-lib.org/dev/reference/implicit_assignment_linter.md)
+
+- [`implicit_coercion_linter`](https://lintr.r-lib.org/dev/reference/implicit_coercion_linter.md)
 
 - [`implicit_integer_linter`](https://lintr.r-lib.org/dev/reference/implicit_integer_linter.md)
 

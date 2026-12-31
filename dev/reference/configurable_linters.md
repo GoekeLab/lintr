@@ -21,6 +21,8 @@ The following linters are tagged with 'configurable':
 
 - [`commas_linter`](https://lintr.r-lib.org/dev/reference/commas_linter.md)
 
+- [`comment_linter`](https://lintr.r-lib.org/dev/reference/comment_linter.md)
+
 - [`condition_call_linter`](https://lintr.r-lib.org/dev/reference/condition_call_linter.md)
 
 - [`conjunct_test_linter`](https://lintr.r-lib.org/dev/reference/conjunct_test_linter.md)
@@ -38,6 +40,8 @@ The following linters are tagged with 'configurable':
 - [`if_switch_linter`](https://lintr.r-lib.org/dev/reference/if_switch_linter.md)
 
 - [`implicit_assignment_linter`](https://lintr.r-lib.org/dev/reference/implicit_assignment_linter.md)
+
+- [`implicit_coercion_linter`](https://lintr.r-lib.org/dev/reference/implicit_coercion_linter.md)
 
 - [`implicit_integer_linter`](https://lintr.r-lib.org/dev/reference/implicit_integer_linter.md)
 

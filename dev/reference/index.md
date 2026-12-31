@@ -58,6 +58,11 @@
 - [`brace_linter()`](https://lintr.r-lib.org/dev/reference/brace_linter.md)
   : Brace linter
 
+- [`can_coerce_linter()`](https://lintr.r-lib.org/dev/reference/can_coerce_linter.md)
+  :
+
+  Require usage of `methods::canCoerce(x, cl)` over `try(as(x, cl))`
+
 - [`class_equals_linter()`](https://lintr.r-lib.org/dev/reference/class_equals_linter.md)
   :
 
@@ -70,6 +75,9 @@
 
 - [`commas_linter()`](https://lintr.r-lib.org/dev/reference/commas_linter.md)
   : Commas linter
+
+- [`comment_linter()`](https://lintr.r-lib.org/dev/reference/comment_linter.md)
+  : Comment linter
 
 - [`commented_code_linter()`](https://lintr.r-lib.org/dev/reference/commented_code_linter.md)
   : Commented code linter
@@ -142,6 +150,11 @@
 
   Require usage of `expect_named(x, n)` over `expect_equal(names(x), n)`
 
+- [`expect_no_condition_linter()`](https://lintr.r-lib.org/dev/reference/expect_no_condition_linter.md)
+  :
+
+  Require usage of `expect_no_*()` over `expect_*(..., NA)`
+
 - [`expect_not_linter()`](https://lintr.r-lib.org/dev/reference/expect_not_linter.md)
   :
 
@@ -211,6 +224,12 @@
 
 - [`implicit_assignment_linter()`](https://lintr.r-lib.org/dev/reference/implicit_assignment_linter.md)
   : Avoid implicit assignment in function calls
+
+- [`implicit_coercion_linter()`](https://lintr.r-lib.org/dev/reference/implicit_coercion_linter.md)
+  :
+
+  Avoid implicit coercion to logical in `if ()` and `while ()`
+  conditions
 
 - [`implicit_integer_linter()`](https://lintr.r-lib.org/dev/reference/implicit_integer_linter.md)
   : Implicit integer linter
@@ -436,6 +455,11 @@
 
 - [`terminal_close_linter()`](https://lintr.r-lib.org/dev/reference/terminal_close_linter.md)
   : Prohibit close() from terminating a function definition
+
+- [`testthat_skip_linter()`](https://lintr.r-lib.org/dev/reference/testthat_skip_linter.md)
+  :
+
+  Require idiomatic usage of `testthat::skip_*()` functions
 
 - [`todo_comment_linter()`](https://lintr.r-lib.org/dev/reference/todo_comment_linter.md)
   : TODO comment linter

@@ -24,6 +24,8 @@ The following linters are tagged with 'package_development':
 
 - [`expect_named_linter`](https://lintr.r-lib.org/dev/reference/expect_named_linter.md)
 
+- [`expect_no_condition_linter`](https://lintr.r-lib.org/dev/reference/expect_no_condition_linter.md)
+
 - [`expect_not_linter`](https://lintr.r-lib.org/dev/reference/expect_not_linter.md)
 
 - [`expect_null_linter`](https://lintr.r-lib.org/dev/reference/expect_null_linter.md)
@@ -39,5 +41,7 @@ The following linters are tagged with 'package_development':
 - [`expect_type_linter`](https://lintr.r-lib.org/dev/reference/expect_type_linter.md)
 
 - [`package_hooks_linter`](https://lintr.r-lib.org/dev/reference/package_hooks_linter.md)
+
+- [`testthat_skip_linter`](https://lintr.r-lib.org/dev/reference/testthat_skip_linter.md)
 
 - [`yoda_test_linter`](https://lintr.r-lib.org/dev/reference/yoda_test_linter.md)
